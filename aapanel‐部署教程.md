@@ -71,7 +71,7 @@ root
 /root/ez-api
 ```
 
-<img width="1180" height="596" alt="添加进程守护" src="https://github.com/user-attachments/assets/2553b171-7d10-4688-8754-baf39bbc2617" />
+<img width="1180" height="599" alt="image_2025-09-04_10-49-17" src="https://github.com/user-attachments/assets/bbb5335d-0a29-4ef4-bc27-f6fbb4b1914c" />
 
 ---
 
@@ -94,8 +94,8 @@ Target URL: http://127.0.0.1:3939
 ### 5. 修改前端配置 `/src/config/index.js`
 
 ```js
-API_MIDDLEWARE_URL = "https://ez.api"
-API_MIDDLEWARE_KEY = "4c6f8e5f9467dc71"
+API_MIDDLEWARE_URL: "https://ez.api"
+API_MIDDLEWARE_KEY: "4c6f8e5f9467dc71"
 ```
 
 <img width="1095" height="330" alt="修改前端配置文件" src="https://github.com/user-attachments/assets/2e7891a4-63d8-49b2-b927-56c2cfe4b485" />
